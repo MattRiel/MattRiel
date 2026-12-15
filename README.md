@@ -35,15 +35,15 @@
 <!--START_SECTION:waka-->
 
 ```dart
-From: 06 December 2026 - To: 13 December 2026
+From: 07 December 2026 - To: 14 December 2026
 
-Total Time: 31 hrs
+Total Time: 27 hrs 6 mins
 
-PHP                        13 hrs 42 mins        ███████████░░░░░░░░░░░░░░   44.22 %
-Markdown                   5 hrs 31 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.80 %
-Python                     3 hrs 11 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.27 %
-TypeScript                 3 hrs 2 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.83 %
-Other                      1 hr 48 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.84 %
+PHP                        15 hrs 39 mins        ██████████████▒░░░░░░░░░░   57.78 %
+Markdown                   2 hrs 50 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.45 %
+TypeScript                 2 hrs 48 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.35 %
+Other                      1 hr 38 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.06 %
+Python                     1 hr 36 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.91 %
 ```
 
 <!--END_SECTION:waka-->
